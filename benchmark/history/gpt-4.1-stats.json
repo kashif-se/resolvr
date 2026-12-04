@@ -1,0 +1,20 @@
+{
+  "llm_calls": 321,
+  "llm_cached": 0,
+  "llm_failed": 2,
+  "prompt_tokens": 337572,
+  "completion_tokens": 25231,
+  "usd": 0.877,
+  "search_calls": 5,
+  "search_cached": 301,
+  "search_failed": 0,
+  "search_credits": 5,
+  "fetches": 6,
+  "fetch_cached": 130,
+  "fetch_failed": 0,
+  "retries": 0,
+  "notes": [],
+  "seconds": 117.0,
+  "model": "openai/gpt-4.1",
+  "mode": "online"
+}

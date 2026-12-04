@@ -1,0 +1,38 @@
+[project]
+name = "resolvr"
+version = "0.1.0"
+description = "Entity resolution for organizations and people with an LLM and web search"
+readme = "README.md"
+authors = [
+    { name = "Kashif Sohail", email = "kashif.ezone@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "rapidfuzz>=3.14.7",
+    "scikit-learn>=1.9.1",
+    "unidecode>=1.4.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+resolvr = "resolvr.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

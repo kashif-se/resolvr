@@ -1,0 +1,30 @@
+{
+  "organizations": {
+    "db_rows": 296,
+    "incoming_rows": 128,
+    "traps": {
+      "match_exact": 14,
+      "match_former_name": 14,
+      "match_homonym": 6,
+      "match_short_name": 10,
+      "match_variant": 12,
+      "new_duplicate": 18,
+      "new_homonym": 12,
+      "new_parent": 6,
+      "new_plain": 22,
+      "new_subsidiary": 14
+    }
+  },
+  "people": {
+    "db_rows": 198,
+    "incoming_rows": 68,
+    "traps": {
+      "match_exact": 10,
+      "match_homonym": 4,
+      "match_variant": 14,
+      "new_duplicate": 12,
+      "new_namesake": 14,
+      "new_plain": 14
+    }
+  }
+}

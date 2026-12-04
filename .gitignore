@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# Python / uv
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# local runs (the benchmark cache and results under benchmark/ are kept on purpose)
+.resolvr/
+out/

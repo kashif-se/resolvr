@@ -1,0 +1,9 @@
+flowchart LR
+    IN[/"incoming records<br/>name + text"/] --> EV["1 · Evidence<br/>one web search<br/>per record"]
+    EV --> CA["2 · Candidates<br/>fuzzy name + TF-IDF<br/>+ link hits"]
+    DB[("existing<br/>database")] --> CA
+    CA --> MA{"3 · Match<br/>LLM: candidate<br/>or NEW"}
+    MA -- "NEW" --> EN["4 · Enrich<br/>profile-site search<br/>+ homepage links"]
+    EN --> DD["5 · Dedupe<br/>pairwise LLM<br/>+ union-find"]
+    DD --> OUT[/"output CSV<br/>+ decisions log"/]
+    MA -- "existing id" --> OUT

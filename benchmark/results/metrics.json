@@ -1,0 +1,198 @@
+{
+  "organizations": {
+    "rows": 128,
+    "decision_accuracy": 0.9609375,
+    "match_precision": 0.9180327868852459,
+    "match_recall": 1.0,
+    "new_accuracy": 0.9609375,
+    "links": {
+      "domain": {
+        "filled": 58,
+        "verifiable": 58,
+        "correct": 51,
+        "gold_known": 72,
+        "precision": 0.8793103448275862,
+        "coverage": 0.7083333333333334
+      },
+      "linkedin": {
+        "filled": 56,
+        "verifiable": 54,
+        "correct": 47,
+        "gold_known": 69,
+        "precision": 0.8703703703703703,
+        "coverage": 0.6811594202898551
+      },
+      "crunchbase": {
+        "filled": 53,
+        "verifiable": 53,
+        "correct": 48,
+        "gold_known": 72,
+        "precision": 0.9056603773584906,
+        "coverage": 0.6666666666666666
+      },
+      "x": {
+        "filled": 46,
+        "verifiable": 37,
+        "correct": 31,
+        "gold_known": 51,
+        "precision": 0.8378378378378378,
+        "coverage": 0.6078431372549019
+      }
+    },
+    "link_precision": 0.8762376237623762,
+    "dedupe": {
+      "gold_pairs": 9,
+      "pred_pairs": 9,
+      "correct_pairs": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_trap": {
+      "match_exact": {
+        "correct": 14,
+        "rows": 14,
+        "accuracy": 1.0
+      },
+      "match_former_name": {
+        "correct": 14,
+        "rows": 14,
+        "accuracy": 1.0
+      },
+      "match_homonym": {
+        "correct": 6,
+        "rows": 6,
+        "accuracy": 1.0
+      },
+      "match_short_name": {
+        "correct": 10,
+        "rows": 10,
+        "accuracy": 1.0
+      },
+      "match_variant": {
+        "correct": 12,
+        "rows": 12,
+        "accuracy": 1.0
+      },
+      "new_duplicate": {
+        "correct": 18,
+        "rows": 18,
+        "accuracy": 1.0
+      },
+      "new_homonym": {
+        "correct": 11,
+        "rows": 12,
+        "accuracy": 0.9166666666666666
+      },
+      "new_parent": {
+        "correct": 6,
+        "rows": 6,
+        "accuracy": 1.0
+      },
+      "new_plain": {
+        "correct": 22,
+        "rows": 22,
+        "accuracy": 1.0
+      },
+      "new_subsidiary": {
+        "correct": 10,
+        "rows": 14,
+        "accuracy": 0.7142857142857143
+      }
+    }
+  },
+  "people": {
+    "rows": 68,
+    "decision_accuracy": 0.9705882352941176,
+    "match_precision": 0.9333333333333333,
+    "match_recall": 1.0,
+    "new_accuracy": 0.9705882352941176,
+    "links": {
+      "linkedin": {
+        "filled": 28,
+        "verifiable": 28,
+        "correct": 24,
+        "gold_known": 40,
+        "precision": 0.8571428571428571,
+        "coverage": 0.6
+      },
+      "crunchbase": {
+        "filled": 20,
+        "verifiable": 20,
+        "correct": 19,
+        "gold_known": 40,
+        "precision": 0.95,
+        "coverage": 0.475
+      },
+      "x": {
+        "filled": 20,
+        "verifiable": 13,
+        "correct": 11,
+        "gold_known": 19,
+        "precision": 0.8461538461538461,
+        "coverage": 0.5789473684210527
+      }
+    },
+    "link_precision": 0.8852459016393442,
+    "dedupe": {
+      "gold_pairs": 6,
+      "pred_pairs": 6,
+      "correct_pairs": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_trap": {
+      "match_exact": {
+        "correct": 10,
+        "rows": 10,
+        "accuracy": 1.0
+      },
+      "match_homonym": {
+        "correct": 4,
+        "rows": 4,
+        "accuracy": 1.0
+      },
+      "match_variant": {
+        "correct": 14,
+        "rows": 14,
+        "accuracy": 1.0
+      },
+      "new_duplicate": {
+        "correct": 12,
+        "rows": 12,
+        "accuracy": 1.0
+      },
+      "new_namesake": {
+        "correct": 12,
+        "rows": 14,
+        "accuracy": 0.8571428571428571
+      },
+      "new_plain": {
+        "correct": 14,
+        "rows": 14,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "run": {
+    "llm_calls": 316,
+    "llm_cached": 0,
+    "llm_failed": 2,
+    "prompt_tokens": 333349,
+    "completion_tokens": 22275,
+    "usd": 0.1302,
+    "search_calls": 0,
+    "search_cached": 301,
+    "search_failed": 0,
+    "search_credits": 0,
+    "fetches": 0,
+    "fetch_cached": 130,
+    "fetch_failed": 0,
+    "retries": 0,
+    "notes": [],
+    "seconds": 71.4,
+    "model": "openai/gpt-4.1-mini",
+    "mode": "online"
+  }
+}
